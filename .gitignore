@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML outputs
+runs/
+models/*.pt
+models/*.onnx
+
+# Datasets
+data/raw/*
+data/processed/*
+datasets/*
+!data/samples/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
